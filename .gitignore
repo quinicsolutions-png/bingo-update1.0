@@ -1,0 +1,15 @@
+# Python / Backend
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node / React Frontend
+node_modules/
+dist/
+.vite/
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
